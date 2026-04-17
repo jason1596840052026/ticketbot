@@ -1,0 +1,41 @@
+telegram:
+  token_env: TG_BOT_TOKEN
+  chat_id_env: TG_CHAT_ID
+
+browser:
+  headless: false
+  user_data_dir: ./.browser_profile
+  navigation_timeout_ms: 25000
+  extra_wait_ms: 4500
+
+runtime:
+  global_request_gap_sec: 3.0
+  state_file: ./state/monitor_state.json
+  sqlite_file: ./state/monitor_records.sqlite3
+  startup_message: true
+
+defaults:
+  interval_sec: 12.0
+  jitter_sec: 2.0
+  cooldown_sec: 120
+
+targets:
+  - id: sample_show_day1
+    name: SAMPLE SHOW Day 1
+    url: https://tixcraft.com/ticket/area/sample_event/12345
+    tags: [SAMPLE]
+    enabled: true
+    include_prices: []
+    exclude_prices: []
+    include_area_keywords: []
+    exclude_area_keywords: [身障, 輪椅]
+
+  - id: sample_show_day2
+    name: SAMPLE SHOW Day 2
+    url: https://tixcraft.com/ticket/area/sample_event/12346
+    tags: [SAMPLE]
+    enabled: true
+    include_prices: [3800, 5800]
+    exclude_prices: []
+    include_area_keywords: [A區, B區]
+    exclude_area_keywords: [身障, 輪椅]

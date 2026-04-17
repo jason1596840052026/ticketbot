@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+.env.*
+!.env.example
+
+.browser_profile/
+.browser_profile*/
+.tmp_profile_*/
+
+state/
+logs/
+run/
+_compare/
+
+*.zip
+
+# Local/private config files (do not publish)
+config/monitors.yaml
+config/monitors.debug_new_targets.yaml
+config/monitors.debug_new_targets_v2.yaml
+config/monitors.notify_test.yaml
+config/monitors.test_6s.yaml
+config/monitors.lioneers_20367.yaml
+config/monitors.lioneers_valid_ids.yaml
+config/monitors.example.local.yaml
+config/*.local.yaml
+
+# Local/private notes
+README.local.md
+docs/IMPLEMENTATION_DECISION_LOG.local.md
+docs/OPEN_SOURCE_REFERENCE_NOTES.local.md
+docs/*.local.md

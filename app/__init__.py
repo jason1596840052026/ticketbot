@@ -1,0 +1,2 @@
+"""TicketBOT package."""
+
